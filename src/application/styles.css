@@ -1,0 +1,164 @@
+/* JavaFX CSS - Leave this comment un/* ================= VARIABLES & THEME ================= */
+.root {
+    -fx-base-bg: #f8fafc;
+    -fx-panel-bg: #ffffff;
+    -fx-text-primary: #1e293b;
+    -fx-text-secondary: #64748b;
+    -fx-accent: #3b82f6;
+    -fx-border: #e2e8f0;
+    -fx-success: #22c55e;
+    -fx-danger: #ef4444;
+}
+
+/* ================= LAYOUT ================= */
+.app-root {
+    -fx-background-color: -fx-base-bg;
+    /* Prioritize Monocraft as requested */
+    -fx-font-family: 'Monocraft', 'Segoe UI', sans-serif; 
+    -fx-font-size: 14px;
+}
+
+.panel {
+    -fx-background-color: -fx-panel-bg;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 5, 0, 0, 2);
+    -fx-background-radius: 8;
+    -fx-border-color: -fx-border;
+    -fx-border-radius: 8;
+}
+
+/* ================= TYPOGRAPHY ================= */
+.panel-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-text-primary;
+}
+
+.heading {
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-text-primary;
+}
+
+.secondary {
+    -fx-font-size: 12px;
+    -fx-text-fill: -fx-text-secondary;
+}
+
+/* ================= CONTROLS ================= */
+.btn {
+    -fx-background-radius: 6;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-font-family: 'Monocraft';
+}
+
+.btn-secondary { -fx-background-color: #64748b; }
+.btn-secondary:hover { -fx-background-color: #475569; }
+
+.btn-success { -fx-background-color: -fx-success; }
+.btn-success:hover { -fx-background-color: #16a34a; }
+
+.btn-danger { -fx-background-color: -fx-danger; }
+.btn-danger:hover { -fx-background-color: #dc2626; }
+
+.btn-run { -fx-background-color: #8b5cf6; }
+.btn-run:hover { -fx-background-color: #7c3aed; }
+
+.input {
+    -fx-background-color: -fx-panel-bg;
+    -fx-text-fill: -fx-text-primary;
+    -fx-border-color: -fx-border;
+    -fx-border-radius: 4;
+    -fx-font-family: 'Monocraft';
+}
+
+.input-label {
+    -fx-text-fill: -fx-text-primary;
+    -fx-font-weight: bold;
+}
+
+/* ================= LISTS & CELLS ================= */
+.task-list {
+    -fx-background-color: transparent;
+    -fx-padding: 5;
+}
+
+.task-cell {
+    -fx-background-color: -fx-panel-bg;
+    -fx-border-color: -fx-border;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.02), 3, 0, 0, 1);
+}
+
+.task-name {
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-text-primary;
+}
+
+.productivity-badge {
+    -fx-background-color: rgba(34, 197, 94, 0.1);
+    -fx-text-fill: -fx-success;
+    -fx-background-radius: 12;
+    -fx-padding: 2 8;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+/* ================= DP TABLE HEATMAP ================= */
+.dp-header {
+    -fx-background-color: -fx-text-secondary;
+    -fx-text-fill: white;
+    -fx-font-size: 10px;
+    -fx-alignment: center;
+    -fx-padding: 4;
+}
+
+.dp-cell {
+    -fx-background-color: -fx-panel-bg;
+    -fx-border-color: -fx-border;
+    -fx-border-width: 0.5;
+    -fx-text-fill: -fx-text-secondary;
+    -fx-font-size: 11px;
+    -fx-min-width: 35px;
+    -fx-min-height: 25px;
+    -fx-alignment: center;
+}
+
+.heat-low { -fx-background-color: rgba(59, 130, 246, 0.1); }
+.heat-med { -fx-background-color: rgba(59, 130, 246, 0.4); -fx-text-fill: black; }
+.heat-high { -fx-background-color: -fx-accent; -fx-text-fill: white; -fx-font-weight: bold; }
+
+/* ================= TOASTS ================= */
+.notis {
+    -fx-background-radius: 8;
+    -fx-padding: 12 20;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 0);
+    -fx-font-family: 'Monocraft';
+}
+.notis-success { -fx-background-color: -fx-success; -fx-text-fill: white; }
+.notis-warning { -fx-background-color: #f59e0b; -fx-text-fill: white; }
+.notis-error { -fx-background-color: -fx-danger; -fx-text-fill: white; }
+
+/* ================= EXTRAS ================= */
+.algorithm-card {
+    -fx-background-color: -fx-panel-bg;
+    -fx-border-color: -fx-border;
+    -fx-border-radius: 8;
+    -fx-padding: 10;
+    -fx-pref-width: 200;
+}
+.dp-card { -fx-border-left-color: -fx-accent; -fx-border-left-width: 4; }
+.greedy-card { -fx-border-left-color: -fx-success; -fx-border-left-width: 4; }
+
+.card-value {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-text-primary;
+}
+
+.code-area {
+    -fx-font-family: 'Monocraft', monospace;
+    -fx-control-inner-background: -fx-base-bg;
+}
